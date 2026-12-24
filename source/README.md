@@ -1,43 +1,25 @@
-# Portfolio source
-
-The editable React application behind [Surya Akhil’s portfolio](https://suryaakhilp18.github.io/MyPortfolio/). Vite builds the static site and GSAP handles the scrolling project gallery.
+# Surya Akhil | Portfolio
 
 ![React](https://img.shields.io/badge/React-202C3B?style=for-the-badge&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-6141C8?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-086C87?style=for-the-badge&logo=tailwindcss&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-235234?style=for-the-badge&logo=greensock&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-202020?style=for-the-badge&logo=threedotjs&logoColor=white)
 
-[**Published site**](../README.md) · [**Profile data**](./src/data.js) · [**Motion**](./src/motion.js) · [**Public assets**](./public/)
+[![Project](https://img.shields.io/badge/Project-0F766E?style=for-the-badge&logo=github&logoColor=white)](../README.md) [![Source](https://img.shields.io/badge/Source-1E3A5F?style=for-the-badge&logo=github&logoColor=white)](./src/)
 
-## Local development
+## Run locally
 
-Use Node.js 22.12+ or 24 with npm. From `source/` run the following commands.
+Use Node.js 22.12+ or 24. Run `npm ci` and `npm run dev`. Open the local address printed by Vite. The root HTML is a Vite entry point and needs the development server or a production build.
 
-```sh
-npm ci
-npm run dev
-```
+## Update content
 
-Open the address printed by Vite. The repository root holds the published build, while this directory holds the application source.
+Edit `src/data.js` for profile text, links, stats, projects, skills and service prices. Project covers use illustrated icons and patterns. To include skill levels, set the corresponding skill category in `profile.levels`. The services section appears when `services` has entries. Keep the portrait and downloadable PDF in `public/`.
 
-## Update the portfolio
+## Contact
 
-| Change | File |
-| --- | --- |
-| Profile, projects, skills, prices and links | [data.js](./src/data.js) |
-| Page components and contact form | [main.jsx](./src/main.jsx) |
-| Gallery animation | [motion.js](./src/motion.js) |
-| Layout and responsive styles | [style.css](./src/style.css) |
-| Portrait and PDF résumé | [public](./public/) |
+The phone number is also used for WhatsApp. Check that the number accepts WhatsApp messages before sharing. Without a provider, the form opens the visitor’s email app with a prefilled draft.
 
-The services section appears when `services` has entries. Set `profile.levels` for skill categories that should show proficiency levels. The contact number also supplies the WhatsApp link.
+For direct submission, create a form at https://formspree.io/ and set `VITE_FORMSPREE_ID` to its public form ID, or set `VITE_WEB3FORMS_KEY` to a public Web3Forms access key from https://web3forms.com/. Use one provider. Set the variable in Vercel project settings before deployment, or in a local .env file and restart Vite. VITE variables are visible in the browser. Never put private credentials there. After configuration, submit a test and confirm receipt in your inbox.
 
-## Contact form
+## Publish
 
-By default, submitting the form opens a prefilled email draft. For direct submission, choose one provider and set its public identifier in `source/.env.local` or the hosting environment.
+Upload the extracted source to a GitHub repository. In Vercel, choose Add New Project, import the repository and select Vite. Use `npm run build` and output directory `dist`. Set the contact environment variable and deploy. The site includes your photo, resume, email and phone number. Deploy only if you want them public.
 
-- [Formspree](https://formspree.io/) uses `VITE_FORMSPREE_ID`.
-- [Web3Forms](https://web3forms.com/) uses `VITE_WEB3FORMS_KEY`.
-
-Restart Vite after editing these variables. Values prefixed with `VITE_` are visible in the browser. Keep private credentials out of the bundle.
-
-## Preview and publish
-
-Run `npm run build` and `npm run preview`. Check mobile layout, reduced motion, keyboard navigation and résumé links. The [root guide](../README.md#deployments) describes the GitHub Pages workflow. For Vercel, set the project root to `source`, the build command to `npm run build` and the output directory to `dist`.
+For a local production check run `npm run build` and `npm run preview`. The built site is also suitable for static hosting from the root of a domain.

@@ -1,10 +1,12 @@
-# Surya Akhil · Developer portfolio
-
-I’m Parupalli Surya Akhil, a computer science undergraduate at Aditya University. I build AI-assisted applications and automate repetitive workflows with n8n.
+# Surya Akhil · Developer Portfolio
 
 ![React](https://img.shields.io/badge/React-202C3B?style=for-the-badge&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-6141C8?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-086C87?style=for-the-badge&logo=tailwindcss&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-235234?style=for-the-badge&logo=greensock&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-202020?style=for-the-badge&logo=threedotjs&logoColor=white)
 
-[**Live portfolio**](https://suryaakhilp18.github.io/MyPortfolio/) · [**Résumé (PDF)**](./resume.pdf) · [**Résumé (Word)**](./resume.docx) · [**LinkedIn**](https://www.linkedin.com/in/surya-akhil-parupalli-589b9928a/) · [**Source guide**](./source/README.md)
+[![Live portfolio](https://img.shields.io/badge/Live%20portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://suryaakhilp18.github.io/MyPortfolio/) [![Resume](https://img.shields.io/badge/Resume-1E3A5F?style=for-the-badge&logo=github&logoColor=white)](./resume.pdf) [![Source](https://img.shields.io/badge/Source-515B6B?style=for-the-badge&logo=github&logoColor=white)](./source/)
+
+**[Explore the live portfolio](https://suryaakhilp18.github.io/MyPortfolio/)** · [Resume (PDF)](https://suryaakhilp18.github.io/MyPortfolio/resume.pdf) · [Resume (Word)](https://suryaakhilp18.github.io/MyPortfolio/resume.docx) · [LinkedIn](https://www.linkedin.com/in/surya-akhil-parupalli-589b9928a/)
+
+I’m Parupalli Surya Akhil, a computer science undergraduate at Aditya University. I build AI-assisted apps for everyday tasks and automate repetitive workflows with n8n.
 
 [![Surya Akhil’s portfolio homepage with a five-panel portrait and links to projects and contact details](./portfolio-preview.jpg)](https://suryaakhilp18.github.io/MyPortfolio/)
 
@@ -18,7 +20,7 @@ I’m Parupalli Surya Akhil, a computer science undergraduate at Aditya Universi
 | [SousVoice](https://github.com/Suryaakhilp18/SousVoice) | Guides cooks through recipes by voice in English, Hindi and Telugu. |
 | [PHC Bridge 2.0](https://github.com/Suryaakhilp18/PHC-Bridge) | Lets clinics create referrals offline and sync them when connectivity returns. |
 
-[Browse the project gallery](https://suryaakhilp18.github.io/MyPortfolio/#projects)
+[Browse all nine projects](https://suryaakhilp18.github.io/MyPortfolio/#projects)
 
 ## How the site works
 

@@ -5,7 +5,7 @@ export const profile = {
   role: "Computer Science Undergraduate",
   tagline: "I build apps that make everyday tasks easier.",
   intro:
-    "I build AI-assisted apps for everyday tasks, from managing email to following recipes hands-free.",
+    "I build AI-assisted apps for everyday tasks and automate repetitive workflows with n8n.",
   photo: "./surya.jpeg",
   resume: "./resume.pdf",
   location: "Kakinada, India",
@@ -132,5 +132,3 @@ export const skills = [
   ["Data analysis", "Microsoft Excel, Power BI", "Reports and dashboards"],
 ];
 export const services = []; // Optional [service, price] pairs
-
-
